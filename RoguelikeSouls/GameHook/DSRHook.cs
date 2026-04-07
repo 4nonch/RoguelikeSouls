@@ -37,7 +37,7 @@ namespace GameHook
         };
 
         public DSRHook(int refreshInterval, int minLifetime) :
-            base(refreshInterval, minLifetime, p => p.MainWindowTitle == "DARK SOULS™: REMASTERED")
+            base(refreshInterval, minLifetime, p => p.ProcessName == "DarkSoulsRemastered")
         {
             Offsets = new DSROffsets();
             CamMan = RegisterRelativeAOB(DSROffsets.CamManBaseAOB, 3, 7, DSROffsets.CamManOffset);
